@@ -1,0 +1,79 @@
+<div class="parent"> 
+    <div class="container" [ngClass]="isSignDivVisiable ? 'active' :'' " id="container">
+
+        <!--signUp section-->
+        <div class="form-container sign-up" >
+            <form [formGroup]="myform" (ngSubmit)="onRegister()">
+                <h1>Create Account</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><img src="assets\images\bxl-google.svg"/></a>
+                    <a href="#" class="icon"><img src="assets\images\bxl-facebook.svg"/></a>
+                    <a href="#" class="icon"><img src="assets\images\bxl-github.svg"/></a>
+                    <a href="#" class="icon"><img src="assets\images\bxl-linkedin.svg"/></a>
+                </div>
+                <span>or use your email for registeration</span>
+                <input type="text"   formControlName='name' required [(ngModel)]="person_Name"   placeholder="Name">
+                <div *ngIf="myform.get('name').touched && myform.get('name').hasError('required')" class="error-div">
+                    the Name Is Required</div>
+
+                <input type="email"   formControlName='email' required [(ngModel)]="person_Email" placeholder="Email">
+                <div *ngIf="myform.get('email').touched && myform.get('email').hasError('required')" class="error-div">
+                    the Email Is Required</div>
+                  <div *ngIf="myform.get('email').hasError('email')" class="error-div">This Isn't Email</div>
+
+
+                <input type="password"   formControlName='password' required [(ngModel)]="person_Password" placeholder="Password">
+                <div *ngIf="myform.get('password').touched && myform.get('password').hasError('required')" class="error-div">
+                    the password Is Required</div>
+
+                <input type="text"   formControlName='phone' required [(ngModel)]="person_Phone" placeholder="Your Phone">
+                    <div *ngIf="myform.get('phone').touched && myform.get('phone').hasError('required')" class="error-div">
+                        the password Is Required</div>
+
+                <button type="submit" [disabled]="myform.invalid">Sign Up</button>
+            </form>
+        </div>
+
+        <!--login section-->
+
+        <div class="form-container sign-in" >
+            <form [formGroup]="myform">
+                <h1>Sign In</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><img src="assets\images\bxl-google.svg"/></a>
+                    <a href="#" class="icon"><img src="assets\images\bxl-facebook.svg"/></a>
+                    <a href="#" class="icon"><img src="assets\images\bxl-github.svg"/></a>
+                    <a href="#" class="icon"><img src="assets\images\bxl-linkedin.svg"/></a>
+                </div>
+                <span>or use your email password</span>
+                <input type="text" formControlName='name' required [(ngModel)]="login_UserName" placeholder="user Name">
+                <div *ngIf="myform.get('name').touched && myform.get('name').hasError('required')" class="error-div">
+                    the UserName Is Required</div>
+                 
+
+                <input type="password" formControlName='password' required   [(ngModel)]="login_Password" placeholder="Password">
+                <div *ngIf="myform.get('password').touched && myform.get('password').hasError('required')" class="error-div">
+                    the password Is Required</div>
+
+                <a href="#">→ Forget Your Password? ←</a>
+                <button (click)="onLogin()">Sign In</button>
+            </form>
+        </div>
+
+
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Welcome Back!</h1>
+                    <p>Enter your personal details to use all of site features</p>
+                    <button type="button" class="hidden" id="login" (click)="isSignDivVisiable = false">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Register with your personal details to use all of site features</p>
+                    <button type="button" class="hidden" id="register" (click)="isSignDivVisiable = true">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
