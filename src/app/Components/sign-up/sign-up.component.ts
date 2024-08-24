@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { FormBuilder, FormControl, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
+import { NgxSpinnerService } from 'ngx-spinner';
 import { catchError } from 'rxjs';
 import { AuthService } from 'src/app/Services/auth.service';
 import { User } from 'src/app/interfaces/entities';
@@ -10,9 +11,9 @@ import { createUserRequest, creatrLoginRequest } from 'src/app/interfaces/reques
   selector: 'app-sign-up',
 
   templateUrl: './sign-up.component.html',
-  styleUrl: './sign-up.component.css'
+  styleUrls: ['./sign-up.component.css']
 })
-export class SignUpComponent {
+export class SignUpComponent implements OnInit{
   
   isSignDivVisiable: boolean  = true;
 
@@ -28,7 +29,11 @@ export class SignUpComponent {
 
 
   myform: any;
-  constructor(private formBuilder: FormBuilder,private router: Router,private userService:AuthService){
+  constructor(private formBuilder: FormBuilder,
+    private router: Router,
+    private userService:AuthService,
+    private spinner:NgxSpinnerService){
+
     this.myform = this.formBuilder.group({
   
       name:new FormControl('', [Validators.required]),
@@ -39,9 +44,13 @@ export class SignUpComponent {
       })
   }
 
+  ngOnInit(): void {
+     
+  }
+
 
   onRegister() {
-
+    this.spinner.show();
     const user:createUserRequest={
       email:this.person_Email,
       username:this.person_Name,
@@ -66,14 +75,25 @@ export class SignUpComponent {
       res=>{
         console.log(res);
         console.log('user signed up');
+        this.spinner.hide();
+        alert('Registration Success');
+
+      }
+      
+      ,error=>{
+        alert('register error');
+        this.spinner.hide();
       }
     )
+ 
 
-    alert('Registration Success')
+  
+    
  
   }
 
   onLogin() {
+    this.spinner.show();
 const user_Login:creatrLoginRequest={
   username:this.login_UserName,
   password:this.login_Password
@@ -83,9 +103,10 @@ this.userService.loginUser(user_Login).subscribe((res:any) => {
   console.log(res)
   localStorage.setItem('token',res.token);
   this.router.navigate(['/'])
-alert()
+
 },error=>{
-  alert('user Not found')
+  alert('user Not found');
+  this.spinner.hide();
 })
 
 
