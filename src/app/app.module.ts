@@ -10,6 +10,8 @@ import { HttpClientModule } from '@angular/common/http';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { SignUpComponent } from './Components/sign-up/sign-up.component';
+import { ForgetPasswordComponent } from './Components/forget-password/forget-password.component';
+import { ResetPasswordComponent } from './Components/reset-password/reset-password.component';
 
 
 
@@ -17,6 +19,8 @@ import { SignUpComponent } from './Components/sign-up/sign-up.component';
   declarations: [
     AppComponent,
     SignUpComponent,
+    ForgetPasswordComponent,
+    ResetPasswordComponent,
   ],
   imports: [
     BrowserModule,

@@ -19,4 +19,18 @@ export class AuthService {
   loginUser(model:creatrLoginRequest){
     return this.http.post('https://fakestoreapi.com/auth/login',model);
   }
+
+
+  sendEmail(email:string){
+    //return this.http.post('https://fakestoreapi.com/auth/changePassword',{email:email});
+    return this.http.post('https://fakestoreapi.com/auth/changePassword',email);
+    console.log("email is " + email);
+
+  }
+
+  resetPassword(resetObj:any){
+  return this.http.post('https://fakestoreapi.com/auth/changePassword',resetObj);
+
+console.log("reset obj is " + resetObj);
+  }
 }

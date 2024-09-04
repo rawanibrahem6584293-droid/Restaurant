@@ -55,7 +55,7 @@
                 <div *ngIf="myform.get('password').touched && myform.get('password').hasError('required')" class="error-div">
                     the password Is Required</div>
 
-                <a href="#">→ Forget Your Password? ←</a>
+                <a href="/forget-password">→ Forget Your Password? ←</a>
                 <button (click)="onLogin()">Sign In</button>
             </form>
         </div>
