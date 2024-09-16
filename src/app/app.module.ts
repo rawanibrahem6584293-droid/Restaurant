@@ -5,10 +5,12 @@ import { AppComponent } from './app.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 import { HttpClientModule } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
+import { ContestsComponent } from './Components/contests/contests.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    ContestsComponent
   ],
   imports: [
     BrowserModule,

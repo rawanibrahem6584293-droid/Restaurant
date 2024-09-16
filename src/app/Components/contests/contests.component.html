@@ -1,0 +1,128 @@
+<div class="contests-container">
+    <div class="contests-first">
+        <div class="contests-availlable">
+            <div>
+                <p class="contests-table-row-one">Current or upcoming contests</p>
+            </div>
+            <table class="contests-table">
+               
+                <tr>
+                    <td class="td">Name </td>
+                    <td class="td">writers </td>
+                    <td class="td">Start </td>
+                    <td class="td">Length </td>
+                    <td class="td"> </td>
+                    <td class="td"> </td>
+                </tr>
+                <tr *ngFor="let con of availlableContests ; index as i">
+                    <td class="td">{{con.name}}</td>
+                    <td class="td">
+                        <p *ngFor="let w of con.writers; index as j">{{w}}</p>
+                    </td>
+                    
+                    <td class="td"> {{con.start}}  </td>
+                    <td class="td">{{con.length}}: 00  </td>
+                    <td class="td">Befor Start {{getWeeks(con.before_start)}} weeks and {{getDays(con.before_start)}} Days</td>
+                    <td class="td">Befor Registeration {{getWeeks(con.before_register)}} weeks and {{getDays(con.before_register)}} Days 
+                        <button class="register-btn">Register</button>
+                    </td>
+                    
+    
+                </tr>
+            </table>
+    
+        </div>
+        <br/><br/>
+    
+        <div class="past-contests">
+            <div>
+                <p class="contests-table-row-one">Current or upcoming contests</p>
+            </div>
+            <table class="contests-table">
+                <tr>
+                    <td class="td">Name </td>
+                    <td class="td">writers </td>
+                    <td class="td">Start </td>
+                    <td class="td">Length </td>
+                    <td class="td"> </td>
+                    <td class="td"> </td>
+                </tr>
+                <tr *ngFor="let cont of contests; index as i">
+                    <td class="td">{{cont.name}}</td>
+                    <td class="td">
+                        <p *ngFor="let w of cont.writers; index as j">{{w}}</p>
+                    </td>
+                    
+                    <td class="td"> {{cont.start}}  </td>
+                    <td class="td">{{cont.length}}:00  </td>
+                    <td class="td"><a href="final-standing"> Final Standing</a></td>
+                    <td class="td">
+                        <a href="#" class="icon">
+                            <svg width="28" height="28" viewBox="0 0 48 48" fill="#000000"><path fill-rule="evenodd" clip-rule="evenodd" d="M24 3c5.523 0 10 4.477 10 10s-4.477 10-10 10-10-4.477-10-10S18.477 3 24 3zm18 35c0-7.714-6.477-12-12-12H18c-5.523 0-12 4.292-12 12v6a2 2 0 002 2h32a2 2 0 002-2v-6zm-12-8c3.742 0 8 2.956 8 8v4H10v-4c0-5.188 4.34-8 8-8h12zM18 13a6 6 0 1112 0 6 6 0 01-12 0z" fill="#405070"/></svg>
+                            x {{cont.allParticipant}}
+                        </a>
+                    </td>
+                    
+    
+                </tr>
+            </table>
+    
+        </div>
+    </div>
+
+      <!-- left section-->
+
+
+    <div class="contests-second">
+
+        <div class="contests-second-one">
+          
+            <p class="contests-second-one-p">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h2v12H4zm10 5H8v2h6v5l6-6-6-6z" fill="#405070"/></svg>
+                pay attention
+            </p>
+            <p class="contests-second-one-p1">Befor Contest</p>
+            <a href="#" class="contests-second-one-a">{{availlableContests[0].name}}</a>
+            <p class="contests-second-one-p-2">{{getWeeks(availlableContests[0].before_start)}} weeks</p>
+
+        </div>
+
+      
+
+        <div class="contests-second-two">
+            <p class="contests-second-one-p">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h2v12H4zm10 5H8v2h6v5l6-6-6-6z" fill="#405070"/></svg>
+                past contests filter
+            </p>
+            <p class="contests-second-one-p-21">Contest Type</p>
+            <select class="filter-select" >
+                <option>Any</option>
+                <option>Type</option>
+                <option>Date</option>
+
+            </select>
+            <p class="contests-second-one-p-21">Rated :</p>
+            <select class="filter-select" >
+                <option>Doesn't Matter</option>
+                <option>Five Stars</option>
+                <option>Four Stars</option>
+                <option>Three Stars</option>
+                <option>Two Stars</option>
+
+            </select>
+            <br/>
+
+            <button class="filter-btn">Filter</button>
+
+            <div class="animation-title">
+                <p class="animation-p">Good Luck In Next Contest</p>
+            </div>
+        </div>
+
+
+
+    </div>
+
+    
+</div>
+

@@ -1,0 +1,169 @@
+.contests-container{
+width: 220vh;
+}
+.contests-first{
+    float: left;
+    width: 50%;
+    margin-left: 200px;
+    margin-top: 50px;
+}
+
+.contests-availlable,.past-contests{
+    border:solid 10px rgb(88, 99, 144);
+    border-radius: 10px;
+    background-color: rgb(88, 99, 144);
+    box-shadow: 7px 7px 7px rgba(160,160,157,0.5);
+   
+}
+.contests-table-row-one{
+    width: 790px;
+    padding: 2px;
+    padding-left: 4px;
+    color: white;
+    background-color: rgb(88, 99, 144);
+    }
+.contests-table{
+background-color: white;
+border-radius: 10px;
+border-color: rgb(88, 99, 144);
+   
+}
+.contests-table tr{
+    width: 1000px;
+  
+   
+}
+.contests-table td{ 
+    padding: 2px;
+    width: 170px;
+    text-align: center;
+    border: solid 1px rgb(208, 209, 213);
+    padding: 5px;
+}
+
+.register-btn{
+    margin-top: 10px;
+    width: 100px;
+    border-radius: 5px;
+    padding: 2px;
+    background-color: rgb(189, 145, 230);
+    color: rgb(51, 50, 50);
+}
+.register-btn:hover{
+    width: 102px;
+    color: white;
+    background-color: rgb(179, 123, 230);
+}
+
+
+
+.contests-second{
+    float: right;
+    width: 35%;
+    margin-top: 50px;
+}
+
+.contests-second-one,.contests-second-two{
+    border: 5px solid rgb(213, 211, 211);
+    border-radius: 20px;
+    width: 300px;
+    box-shadow: 3px 3px 3px rgba(160,160,157,0.5);
+   
+    
+}
+
+.contests-second-one-p{
+    border-bottom: solid 1px rgb(231, 234, 234);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: 290px;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(88, 99, 144);
+    padding: 10px;
+    background-color: rgb(213, 211, 211);
+}
+
+.contests-second-two{
+    margin-top: 20px;
+}
+.contests-second-one-p1{
+    padding-left: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(88, 99, 144);
+    text-align: center;
+}
+
+.contests-second-one-a{
+    padding-left: 10px;
+    text-align: center;
+    margin-left: 50px;
+    position: relative;
+    bottom: 20px;
+    font-size: 16px;
+}
+
+.contests-second-one-p-2{
+    padding-left: 10px;
+    text-align: center;
+    font-size: 16px;
+    position: relative;
+    bottom: 17px;
+    color: gray;
+}
+.filter-select{
+    width: 250px;
+    height: 30px;
+    padding-left: 10px;
+    margin-left: 10px;
+    border: solid 1px rgb(221, 216, 216);
+    background-color: white;
+
+}
+.contests-second-one-p-21{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.filter-btn{
+    margin: 10px;
+    padding: 2px;
+margin-left: 75px;
+font-size: 20px;
+width: 100px;
+height: 35px;
+border: solid 1px rgb(221, 216, 216);
+border-radius: 5px;
+background-color: rgb(128, 144, 164);
+color: rgb(29, 27, 27);
+}
+.filter-btn:hover{
+    width: 105px;
+    color: white;
+    background-color: rgb(113, 140, 172);
+
+}
+.animation-title{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    animation: text-animation infinite 10s linear;
+    border: 2px solid rgb(195, 223, 10);
+    padding: 4px;
+}
+.animation-p{
+font-size: 20px;
+font-weight: 600;
+}
+
+@keyframes text-animation {
+    0%{
+        transform: translateX(-40px);
+    }
+    50%{
+        transform: translatex(300px);
+    }
+    100%{
+        transform: translateX(-40px);
+    }
+  }
