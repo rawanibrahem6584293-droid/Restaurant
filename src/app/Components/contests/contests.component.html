@@ -14,7 +14,7 @@
                     <td class="td"> </td>
                     <td class="td"> </td>
                 </tr>
-                <tr *ngFor="let con of availlableContests ; index as i">
+                <tr *ngFor="let con of availableContest ; index as i">
                     <td class="td">{{con.name}}</td>
                     <td class="td">
                         <p *ngFor="let w of con.writers; index as j">{{w}}</p>
@@ -55,7 +55,7 @@
                     
                     <td class="td"> {{cont.start}}  </td>
                     <td class="td">{{cont.length}}:00  </td>
-                    <td class="td"><a href="final-standing"> Final Standing</a></td>
+                    <td class="td"><button (click)=" finalContest(cont.id)"> Final Standing</button></td>
                     <td class="td">
                         <a href="#" class="icon">
                             <svg width="28" height="28" viewBox="0 0 48 48" fill="#000000"><path fill-rule="evenodd" clip-rule="evenodd" d="M24 3c5.523 0 10 4.477 10 10s-4.477 10-10 10-10-4.477-10-10S18.477 3 24 3zm18 35c0-7.714-6.477-12-12-12H18c-5.523 0-12 4.292-12 12v6a2 2 0 002 2h32a2 2 0 002-2v-6zm-12-8c3.742 0 8 2.956 8 8v4H10v-4c0-5.188 4.34-8 8-8h12zM18 13a6 6 0 1112 0 6 6 0 01-12 0z" fill="#405070"/></svg>
@@ -82,8 +82,8 @@
                 pay attention
             </p>
             <p class="contests-second-one-p1">Befor Contest</p>
-            <a href="#" class="contests-second-one-a">{{availlableContests[0].name}}</a>
-            <p class="contests-second-one-p-2">{{getWeeks(availlableContests[0].before_start)}} weeks</p>
+            <a href="#" class="contests-second-one-a">{{availableContest[0].name}}</a>
+            <p class="contests-second-one-p-2">{{getWeeks(availableContest[0].before_start)}} weeks</p>
 
         </div>
 

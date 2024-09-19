@@ -44,4 +44,16 @@ export interface Contests{
     contestants:number;
     outOfCompetition:number;
     allParticipant:number;
+    contester:Contester[]
+}
+
+export interface Contester{
+    id:number;
+    name:string;
+    score:number;
+    penality:number;
+    results:{
+        res:string,
+        sign:number
+    }[]
 }
