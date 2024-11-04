@@ -9,14 +9,7 @@
     font-size: 20px;
 
 }
-.sinalstanding-table{
-    border:solid 10px rgb(88, 99, 144);
-    border-radius: 10px;
-    background-color: rgb(88, 99, 144);
-    box-shadow: 7px 7px 7px rgba(160,160,157,0.5);
-    width: 1400px;
-    margin-left: 100px;
-}
+
 
 .contests-table-row-one{
     width: 700px;
@@ -28,7 +21,14 @@
     .contests-table{
         background-color: rgb(254, 255, 255);
         border-radius: 10px;
-        border-color: rgb(88, 99, 144);
+        border-radius: 17px;
+        border: 5px solid rgb(88, 99, 144);
+        }
+
+        .contests-table tr{
+            width: 100%;
+            border: 1px solid rgb(88, 99, 144);
+          
            
         }
 
@@ -36,13 +36,13 @@
         .id,.score,.space{
             border: solid 1px rgb(208, 209, 213);
             padding: 5px;
-            width: 50px;
+            width: 5%;
             text-align: center;
         }
         .name {
             border: solid 1px rgb(208, 209, 213);
             padding: 5px;
-            width:500px;
+            width:25%;
             text-align: left;
             padding-left: 20px;
             font-size: 20px;
@@ -60,7 +60,7 @@
             border: solid 1px rgb(208, 209, 213);
             padding: 5px;
             text-align: center;
-            width: 100px;
+            width: 6%;
             font-size: 20px;
         }
         .result-sign{

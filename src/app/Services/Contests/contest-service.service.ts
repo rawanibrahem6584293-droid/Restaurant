@@ -16,7 +16,7 @@ export class ContestServiceService {
     name:"Codeforces Round (Div. 2)",
     problems:[{  id:1,contestId:1,type:"Algorithms",type1:"coding",points:3,submissions:[],acceptsSubmissions:[" ",""]}],
     writers:["bbbb","gggg"],
-    start:new Date("2/14/2024"),
+    start:new Date("2/14/2025"),
     length:40,
     contestants:400,
     outOfCompetition:200,
@@ -31,7 +31,7 @@ export class ContestServiceService {
     name:"Codeforces Round (Div. 2)",
     problems:[{  id:1,contestId:1,type:"Algorithms",type1:"coding",points:3,submissions:[],acceptsSubmissions:[" ",""]}],
     writers:["bbbb","gggg"],
-    start:new Date("4/14/2024"),
+    start:new Date("4/14/2025"),
     length:40,
     contestants:400,
     outOfCompetition:200,
@@ -66,10 +66,10 @@ export class ContestServiceService {
       name:"Codeforces Round (Div. 3)",
       problems:[{  id:1,contestId:1,type:"Algorithms",type1:"coding",points:3,submissions:[],acceptsSubmissions:[" ",""]}],
       writers:["bbbb","gggg","jjjj"],
-      start:new Date("10/13/2024"),
+      start:new Date("5/15/2025"),
       length:40,
       before_start:15,
-      before_register:5
+      before_register:new Date("5/13/2025")
     },
     {id:2,
       name:"Codeforces Round (Div. 3)",
@@ -78,7 +78,7 @@ export class ContestServiceService {
       start:new Date("3/1/2025"),
       length:33,
       before_start:17,
-      before_register:7
+      before_register:new Date("2/29/2025")
     },
   
   ]

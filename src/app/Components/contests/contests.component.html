@@ -22,8 +22,8 @@
                     
                     <td class="td"> {{con.start}}  </td>
                     <td class="td">{{con.length}}: 00  </td>
-                    <td class="td">Befor Start {{getWeeks(con.before_start)}} weeks and {{getDays(con.before_start)}} Days</td>
-                    <td class="td">Befor Registeration {{getWeeks(con.before_register)}} weeks and {{getDays(con.before_register)}} Days 
+                    <td class="td">Before Start {{getWeeks(con.start)}} weeks and {{getDays(con.start)}} Days</td>
+                    <td class="td">Before Registeration {{getWeeks(con.before_register)}} weeks and {{getDays(con.before_register)}} Days 
                         <button class="register-btn">Register</button>
                     </td>
                     
@@ -36,7 +36,7 @@
     
         <div class="past-contests">
             <div>
-                <p class="contests-table-row-one">Current or upcoming contests</p>
+                <p class="contests-table-row-one">Past contests</p>
             </div>
             <table class="contests-table">
                 <tr>
@@ -55,9 +55,9 @@
                     
                     <td class="td"> {{cont.start}}  </td>
                     <td class="td">{{cont.length}}:00  </td>
-                    <td class="td"><button (click)=" finalContest(cont.id)"> Final Standing</button></td>
+                    <td class="td"><button class="final-btn" (click)=" finalContest(cont.id)"> Final Standing</button></td>
                     <td class="td">
-                        <a href="#" class="icon">
+                        <a href="particpants" class="icon">
                             <svg width="28" height="28" viewBox="0 0 48 48" fill="#000000"><path fill-rule="evenodd" clip-rule="evenodd" d="M24 3c5.523 0 10 4.477 10 10s-4.477 10-10 10-10-4.477-10-10S18.477 3 24 3zm18 35c0-7.714-6.477-12-12-12H18c-5.523 0-12 4.292-12 12v6a2 2 0 002 2h32a2 2 0 002-2v-6zm-12-8c3.742 0 8 2.956 8 8v4H10v-4c0-5.188 4.34-8 8-8h12zM18 13a6 6 0 1112 0 6 6 0 01-12 0z" fill="#405070"/></svg>
                             x {{cont.allParticipant}}
                         </a>
@@ -81,9 +81,9 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h2v12H4zm10 5H8v2h6v5l6-6-6-6z" fill="#405070"/></svg>
                 pay attention
             </p>
-            <p class="contests-second-one-p1">Befor Contest</p>
+            <p class="contests-second-one-p1">Before Contest</p>
             <a href="#" class="contests-second-one-a">{{availableContest[0].name}}</a>
-            <p class="contests-second-one-p-2">{{getWeeks(availableContest[0].before_start)}} weeks</p>
+            <p class="contests-second-one-p-2">{{getWeeks(availableContest[0].start)}} weeks</p>
 
         </div>
 

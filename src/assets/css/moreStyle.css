@@ -1,0 +1,8 @@
+.sinalstanding-table{
+    border:solid 10px rgb(88, 99, 144);
+    border-radius: 10px;
+    background-color: rgb(88, 99, 144);
+    box-shadow: 7px 7px 7px rgba(160,160,157,0.5);
+    width: 1400px;
+    margin-left: 100px;
+}

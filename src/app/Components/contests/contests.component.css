@@ -16,26 +16,29 @@ width: 220vh;
    
 }
 .contests-table-row-one{
-    width: 790px;
+   
     padding: 2px;
     padding-left: 4px;
     color: white;
     background-color: rgb(88, 99, 144);
+    
     }
 .contests-table{
 background-color: white;
-border-radius: 10px;
-border-color: rgb(88, 99, 144);
+border-radius: 17px;
+border: 5px solid rgb(88, 99, 144);
+
    
 }
 .contests-table tr{
-    width: 1000px;
+    width: 100%;
+    border: 1px solid rgb(88, 99, 144);
   
    
 }
 .contests-table td{ 
     padding: 2px;
-    width: 170px;
+    width: 16.6%;
     text-align: center;
     border: solid 1px rgb(208, 209, 213);
     padding: 5px;
@@ -44,13 +47,14 @@ border-color: rgb(88, 99, 144);
 .register-btn{
     margin-top: 10px;
     width: 100px;
+    border-color: rgb(189, 145, 230);
     border-radius: 5px;
     padding: 2px;
     background-color: rgb(189, 145, 230);
     color: rgb(51, 50, 50);
 }
 .register-btn:hover{
-    width: 102px;
+  
     color: white;
     background-color: rgb(179, 123, 230);
 }
@@ -58,9 +62,10 @@ border-color: rgb(88, 99, 144);
 
 
 .contests-second{
-    float: right;
+    float: left;
     width: 35%;
     margin-top: 50px;
+    margin-left: 20px;
 }
 
 .contests-second-one,.contests-second-two{
@@ -83,7 +88,14 @@ border-color: rgb(88, 99, 144);
     padding: 10px;
     background-color: rgb(213, 211, 211);
 }
-
+.final-btn{
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(237, 234, 234);
+}
+.final-btn:hover{
+background-color: rgb(205, 200, 200);
+}
 .contests-second-two{
     margin-top: 20px;
 }
@@ -138,13 +150,13 @@ background-color: rgb(128, 144, 164);
 color: rgb(29, 27, 27);
 }
 .filter-btn:hover{
-    width: 105px;
+  
     color: white;
     background-color: rgb(113, 140, 172);
 
 }
 .animation-title{
-    position: absolute;
+    position:fixed;
     bottom: 0px;
     right: 0px;
     animation: text-animation infinite 10s linear;
@@ -166,4 +178,31 @@ font-weight: 600;
     100%{
         transform: translateX(-40px);
     }
+  }
+
+  @media screen and (max-width:1410px) {
+.contests-first{
+    width: 45%;
+}
+
+.contests-second{
+    float: left;
+    margin-left: 20px;
+}
+  }
+
+  @media screen and (max-width:1350px){
+    .contests-first{
+        width: 45%;
+    }
+
+  
+  }
+
+  @media screen and (max-width:967px) {
+    .contests-first{
+        width: 35%;
+    }
+
+    
   }

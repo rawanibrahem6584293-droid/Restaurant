@@ -2,10 +2,11 @@ import { Component } from '@angular/core';
 import { ContestServiceService } from 'src/app/Services/Contests/contest-service.service';
 import { Contester, Contests } from 'src/app/interfaces/entities';
 
+
 @Component({
   selector: 'app-final-contest',
   templateUrl: './final-contest.component.html',
-  styleUrls: ['./final-contest.component.css']
+  styleUrls: ['./final-contest.component.css','../../../assets/css/moreStyle.css']
 })
 export class FinalContestComponent {
 

@@ -31,7 +31,7 @@ export interface AvailableContest{
     start:Date;
     length:number;
     before_start:number;
-    before_register:number;
+    before_register:Date;
 }
 
 export interface Contests{

@@ -7,12 +7,14 @@ import { HttpClientModule } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
 import { ContestsComponent } from './Components/contests/contests.component';
 import { FinalContestComponent } from './Components/final-contest/final-contest.component';
+import { ParticpantsComponent } from './Components/particpants/particpants.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     ContestsComponent,
-    FinalContestComponent
+    FinalContestComponent,
+    ParticpantsComponent
   ],
   imports: [
     BrowserModule,
