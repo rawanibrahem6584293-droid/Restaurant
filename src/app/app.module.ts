@@ -1,28 +1,37 @@
-import { NgModule } from '@angular/core';
+import { NgModule, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
+import{BrowserAnimationsModule}from '@angular/platform-browser/animations';
+import {NgxSpinnerModule}from "ngx-spinner";
+
 import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 import { HttpClientModule } from '@angular/common/http';
 import { FormsModule } from '@angular/forms';
-import { ContestsComponent } from './Components/contests/contests.component';
-import { FinalContestComponent } from './Components/final-contest/final-contest.component';
-import { ParticpantsComponent } from './Components/particpants/particpants.component';
+import { SignUpComponent } from './Components/sign-up/sign-up.component';
+import { ForgetPasswordComponent } from './Components/forget-password/forget-password.component';
+import { ResetPasswordComponent } from './Components/reset-password/reset-password.component';
+
 
 @NgModule({
   declarations: [
     AppComponent,
-    ContestsComponent,
-    FinalContestComponent,
-    ParticpantsComponent
+    SignUpComponent,
+    ForgetPasswordComponent,
+    ResetPasswordComponent,
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     NgbModule,
     HttpClientModule,
-    FormsModule
+    FormsModule,
+    //ReactiveFormsModule,
+    BrowserAnimationsModule,
+    NgxSpinnerModule.forRoot({type:'square-jelly-box'}),
+    
   ],
+  schemas:[CUSTOM_ELEMENTS_SCHEMA],
   providers: [],
   bootstrap: [AppComponent]
 })

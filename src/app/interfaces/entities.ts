@@ -8,6 +8,7 @@ export interface Category {
     id: number;
     label: String;
 }
+
 export interface Submission{
 
 }
@@ -57,3 +58,4 @@ export interface Contester{
         sign:number
     }[]
 }
+
