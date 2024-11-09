@@ -7,11 +7,13 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 import { HttpClientModule } from '@angular/common/http';
-import { FormsModule } from '@angular/forms';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { SignUpComponent } from './Components/sign-up/sign-up.component';
 import { ForgetPasswordComponent } from './Components/forget-password/forget-password.component';
 import { ResetPasswordComponent } from './Components/reset-password/reset-password.component';
-
+import { ContestsComponent } from './Components/contests/contests.component';
+import { ParticpantsComponent } from './Components/particpants/particpants.component';
+import { FinalContestComponent } from './Components/final-contest/final-contest.component';
 
 @NgModule({
   declarations: [
@@ -19,6 +21,9 @@ import { ResetPasswordComponent } from './Components/reset-password/reset-passwo
     SignUpComponent,
     ForgetPasswordComponent,
     ResetPasswordComponent,
+    ContestsComponent,
+    ParticpantsComponent,
+    FinalContestComponent
   ],
   imports: [
     BrowserModule,
@@ -26,7 +31,7 @@ import { ResetPasswordComponent } from './Components/reset-password/reset-passwo
     NgbModule,
     HttpClientModule,
     FormsModule,
-    //ReactiveFormsModule,
+    ReactiveFormsModule,
     BrowserAnimationsModule,
     NgxSpinnerModule.forRoot({type:'square-jelly-box'}),
     

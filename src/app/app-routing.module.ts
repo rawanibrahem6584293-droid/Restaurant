@@ -11,7 +11,7 @@ import { ResetPasswordComponent } from './Components/reset-password/reset-passwo
 const routes: Routes = [
   {path:"contests",component:ContestsComponent},
   {path:"final-standing",component:FinalContestComponent},
-  {path:"particpants" , component:ParticpantsComponent}
+  {path:"particpants" , component:ParticpantsComponent},
 
 {path:'signup',component:SignUpComponent},
 {path:'forget-password',component:ForgetPasswordComponent},
