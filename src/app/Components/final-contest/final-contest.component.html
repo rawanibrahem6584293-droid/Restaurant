@@ -1,0 +1,53 @@
+<div class="standing-content">
+
+    <h3 class="contest-name">{{ contests[id-1].name}}</h3>
+    <p class="finalcontest-p"> Final Standings , Open hacking Phase finished</p>
+    <p class="finalcontest-p">[trusted participants only]</p>
+
+    <div class="sinalstanding-table">
+
+    <div>
+        <p class="contests-table-row-one">Current or upcoming contests</p>
+    </div>
+
+
+    <table class="contests-table">
+        <tr>
+            <td class="id head">#</td>
+            <td class="name head">who</td>
+            <td td class="score head">=</td>
+            <td class="penality head">Penality</td>
+            <td class="space head"> *</td>
+            <td class="result headd"><a href="#">A</a></td>
+            <td class="result headd"><a href="#">B</a></td>
+            <td class="result headd"><a href="#">C</a></td>
+            <td class="result headd"><a href="#">D</a></td>
+            <td class="result headd"><a href="#">E</a></td>
+            <td class="result headd"><a href="#">F</a></td>
+            <td class="result headd"><a href="#">G1</a></td>
+            <td class="result headd"><a href="#">G2</a></td>
+            <td class="result headd"><a href="#">G3</a></td>
+
+        </tr>
+
+        <tr *ngFor="let fin of contests[id-1].contester; index as i">
+            <td class="id">{{fin.id}}</td>
+            <td class="name">{{fin.name}}</td>
+            <td class="score">{{fin.score}}</td>
+            <td class="penality"> {{fin.penality}}   </td>
+            <td class="space"> </td>
+            <td  *ngFor="let w of fin.results; index as j" class="result">
+                <p class="result-sign" *ngIf="w.sign == 0"> {{"+" }}</p>
+                <p class="result-sign" *ngIf="w.sign!=0"> {{"+" + w.sign }}</p>
+                <p class="result-res"> {{w.res}}</p>
+           
+           
+            </td>
+           
+
+
+        </tr>
+    </table>
+
+</div>
+</div>
