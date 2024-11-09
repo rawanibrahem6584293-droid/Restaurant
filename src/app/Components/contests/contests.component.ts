@@ -25,7 +25,9 @@ this.contests=conServise.contests;
  // let x= Math.trunc(result);
   // return x;
 const x=date.getMonth();
-const week=x/4;
+
+const week=x*4;
+
 return week;
 
   }
