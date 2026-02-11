@@ -1,4 +1,7 @@
 
+.standing-content{
+    width: 200vh;
+}
 .contest-name{
     color: rgb(88, 99, 144);
     margin-top:30px;
@@ -9,10 +12,18 @@
     font-size: 20px;
 
 }
+.sinalstanding-table{
+    border:solid 10px rgb(88, 99, 144);
+    border-radius: 10px;
+    background-color: rgb(88, 99, 144);
+    box-shadow: 7px 7px 7px rgba(160,160,157,0.5);
+    width:80%;
+    margin-left: 100px;
+}
 
 
 .contests-table-row-one{
-    width: 700px;
+   
     padding: 2px;
     padding-left: 4px;
     color: white;

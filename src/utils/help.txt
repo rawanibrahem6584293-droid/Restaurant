@@ -1,0 +1,19 @@
+
+
+signup page is :with the route "http://localhost:4200/signup"
+signup section where we enter name, email ,password and phone
+when we successful signup we can press at the login button then to the home page "contests page".
+if we forget the password press at the "forget your password"
+forget-password page:
+it moves us to the route "http://localhost:4200/forget-password"
+we enter the email and press the "Submit button" to check the email,
+ then it moves to the reset password page with the route "http://localhost:4200/reset/token"
+ reset-password page:
+we enter new password and repeat it again ,press the "Reset Button" to complete this process
+contests page: with the route "http://localhost:4200/contests"
+there are two types of contests : first is the upcoming contests that is the contests in the future 
+haven't registered yet 
+second is the past contests , the contests which is completed, when we pressed the "Final Standing Button"
+we moves to the "final-contest page ": with the route "http://localhost:4200/final-standing"
+where it displays the final results of participants and rates of them
+

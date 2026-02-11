@@ -47,4 +47,12 @@ this.conServise.theId=id;
 this.route.navigate(['final-standing']);
 console.log(this.conServise.theId)
   }
+
+  participantContest(id:number){
+    this.conServise.patricipantContestId=id;
+    this.route.navigate(['particpants']);
+    console.log('dsfgdfgfdhfhffd')
+    console.log(this.conServise.patricipantContestId);
+
+  }
 }

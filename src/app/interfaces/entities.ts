@@ -68,7 +68,8 @@ export interface Contests{
     contestants:number;
     outOfCompetition:number;
     allParticipant:number;
-    contester:Contester[]
+    contester:Contester[];
+   
 }
 
 export interface Contester{
@@ -79,6 +80,7 @@ export interface Contester{
     results:{
         res:string,
         sign:number
-    }[]
+    }[];
+    Rating:number
 }
 

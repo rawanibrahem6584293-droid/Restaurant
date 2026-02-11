@@ -1,0 +1,23 @@
+.participants-page{
+    width: 220vh;
+}
+.contest-name{
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+
+.sinalstanding-table{
+    border:solid 10px rgb(88, 99, 144);
+    border-radius: 10px;
+    background-color: rgb(88, 99, 144);
+    box-shadow: 7px 7px 7px rgba(160,160,157,0.5);
+}
+.contests-table-row-one{
+    padding: 2px;
+    padding-left: 4px;
+    color: white;
+    background-color: rgb(88, 99, 144);
+}
+

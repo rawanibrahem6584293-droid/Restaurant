@@ -9,7 +9,6 @@ import { createUserRequest, creatrLoginRequest } from 'src/app/interfaces/reques
 
 @Component({
   selector: 'app-sign-up',
-
   templateUrl:'./sign-up.component.html',
   styleUrls: ['./sign-up.component.css']
 })
@@ -102,7 +101,7 @@ const user_Login:creatrLoginRequest={
 this.userService.loginUser(user_Login).subscribe((res:any) => {
   console.log(res)
   localStorage.setItem('token',res.token);
-  this.router.navigate(['/'])
+  this.router.navigate(['/contests'])
 
 },error=>{
   alert('user Not found');

@@ -1,1 +1,35 @@
-<p>particpants works!</p>
+<div class="participants-page">
+
+    <h3 class="contest-name">{{contests[1].name }}</h3>
+    <div class="participants-number">
+        <p> total : {{contests[1].contestants}}</p>
+        <p> contestants : {{contests[1].allParticipant}}</p>
+        <p> Out of competition : {{contests[1].outOfCompetition}}</p>
+
+    </div>
+
+    <div class="sinalstanding-table">
+
+        <div>
+            <p class="contests-table-row-one">Regitered participants</p>
+        </div>
+
+        <table class="contests-table">
+            <tr>
+                <td class="id head">#</td>
+                <td class="name head">Handle</td>
+                <td td class="score head">Rating</td>
+
+            </tr>
+            <tr *ngFor="let parti of contests[1].contester; index as i">
+            <td >{{parti.id}}</td>
+            <td >{{parti.name}}</td>
+            <td >{{parti.Rating}}</td>
+            </tr>
+        </table>        
+
+        </div>
+
+</div>
+
+

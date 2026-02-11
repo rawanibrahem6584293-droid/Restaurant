@@ -1,5 +1,5 @@
 .contests-container{
-width: 220vh;
+width: 200vh;
 }
 .contests-first{
     float: left;
@@ -95,6 +95,11 @@ border: 5px solid rgb(88, 99, 144);
 }
 .final-btn:hover{
 background-color: rgb(205, 200, 200);
+}
+
+.icon{
+    border: none;
+    background: none;
 }
 .contests-second-two{
     margin-top: 20px;
@@ -199,10 +204,36 @@ font-weight: 600;
   
   }
 
-  @media screen and (max-width:967px) {
+  @media screen and (max-width:975px) {
     .contests-first{
         width: 35%;
+        margin-right: 20px;
     }
+    .contests-availlable,.past-contests{
+        
+    }
+    .contests-table{
+        border: 0.5px solid rgb(88, 99, 144);
+        max-width: max-content;
+           
+        }
+        .contests-table tr{    
+           
+        }
+        .contests-table td{ 
+            width: 5%;
+            text-align: center;
+            border: solid 1px rgb(208, 209, 213);
+            padding: 0.1px;
+        }
+        .contests-second{
+            float: right;
+        }
+        .register-btn{
+            margin-top: 10px;
+            width: 80%;
+            padding: 0px;
+        }
 
     
   }

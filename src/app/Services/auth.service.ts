@@ -22,15 +22,17 @@ export class AuthService {
 
 
   sendEmail(email:string){
+    console.log("email is " + email);
     //return this.http.post('https://fakestoreapi.com/auth/changePassword',{email:email});
     return this.http.post('https://fakestoreapi.com/auth/changePassword',email);
-    console.log("email is " + email);
+
 
   }
 
   resetPassword(resetObj:any){
+    console.log("reset obj is " + resetObj);
   return this.http.post('https://fakestoreapi.com/auth/changePassword',resetObj);
 
-console.log("reset obj is " + resetObj);
+
   }
 }
